@@ -1,0 +1,10 @@
+- id: '1761535331524'
+  alias: Flush toilet
+  description: Testing
+  triggers:
+  - trigger: homeassistant
+    event: start
+    id: '12345'
+  conditions: []
+  actions: []
+  mode: single

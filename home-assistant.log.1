@@ -1,0 +1,89 @@
+2025-10-27 11:01:36.015 ERROR (MainThread) [habluetooth.scanner] hci0 (DC:1B:A1:C5:1E:BB): Failed to force stop scanner: 'NoneType' object has no attribute 'send'
+2025-10-27 11:01:38.191 ERROR (MainThread) [habluetooth.scanner] hci0 (DC:1B:A1:C5:1E:BB): Failed to force stop scanner: 'NoneType' object has no attribute 'send'
+2025-10-27 11:01:38.193 ERROR (MainThread) [habluetooth.scanner] hci0 (DC:1B:A1:C5:1E:BB): Failed to force stop scanner: 'NoneType' object has no attribute 'send'
+2025-10-27 11:01:43.250 ERROR (MainThread) [habluetooth.scanner] hci0 (DC:1B:A1:C5:1E:BB): Failed to force stop scanner: 'NoneType' object has no attribute 'send'
+2025-10-27 11:01:48.269 ERROR (MainThread) [habluetooth.scanner] hci0 (DC:1B:A1:C5:1E:BB): Failed to force stop scanner: 'NoneType' object has no attribute 'send'
+2025-10-27 11:02:03.629 ERROR (MainThread) [habluetooth.scanner] hci0 (DC:1B:A1:C5:1E:BB): Failed to force stop scanner: 'NoneType' object has no attribute 'send'
+2025-10-27 11:02:28.517 ERROR (MainThread) [habluetooth.scanner] hci0 (DC:1B:A1:C5:1E:BB): Failed to force stop scanner: 'NoneType' object has no attribute 'send'
+2025-10-27 11:03:23.792 ERROR (MainThread) [habluetooth.scanner] hci0 (DC:1B:A1:C5:1E:BB): Failed to force stop scanner: 'NoneType' object has no attribute 'send'
+2025-10-27 11:03:48.892 ERROR (MainThread) [habluetooth.scanner] hci0 (DC:1B:A1:C5:1E:BB): Failed to force stop scanner: 'NoneType' object has no attribute 'send'
+2025-10-27 11:04:44.035 ERROR (MainThread) [habluetooth.scanner] hci0 (DC:1B:A1:C5:1E:BB): Failed to force stop scanner: 'NoneType' object has no attribute 'send'
+2025-10-27 11:05:09.041 ERROR (MainThread) [homeassistant.config_entries] Error setting up entry Intel Corporate None (DC:1B:A1:C5:1E:BB) for bluetooth
+Traceback (most recent call last):
+  File "/usr/src/homeassistant/homeassistant/config_entries.py", line 761, in __async_setup_with_context
+    result = await component.async_setup_entry(hass, self)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/src/homeassistant/homeassistant/components/bluetooth/__init__.py", line 403, in async_setup_entry
+    await async_update_device(hass, entry, adapter, details)
+  File "/usr/src/homeassistant/homeassistant/components/bluetooth/__init__.py", line 330, in async_update_device
+    device_entry = device_registry.async_get_or_create(
+        config_entry_id=entry.entry_id,
+    ...<5 lines>...
+        hw_version=details.get(ADAPTER_HW_VERSION),
+    )
+  File "/usr/src/homeassistant/homeassistant/helpers/device_registry.py", line 866, in async_get_or_create
+    raise HomeAssistantError(
+        f"Can't link device to unknown config entry {config_entry_id}"
+    )
+homeassistant.exceptions.HomeAssistantError: Can't link device to unknown config entry 01K8HQTBG9HWSC0D90YHY2793M
+2025-10-27 11:28:54.522 ERROR (MainThread) [frontend.js.legacy.202510014] Uncaught error from Chrome 87.0.4280.144 on Ubuntu 20.04
+TypeError: Cannot read property 'domain' of undefined
+_keyFunction (src/panels/config/integrations/dialog-add-integration.ts:482:16)
+keyFunction (node_modules/@lit-labs/virtualizer/src/virtualize.ts:116:41)
+r (node_modules/lit-html/src/directives/repeat.ts:56:28)
+dt (node_modules/lit-html/src/directives/repeat.ts:93:52)
+update (node_modules/lit-html/src/directive.ts:135:16)
+_$AS (node_modules/lit-html/src/lit-html.ts:1174:23)
+S (node_modules/lit-html/src/lit-html.ts:1452:12)
+_$AI (node_modules/lit-html/src/async-directive.ts:366:18)
+setValue (node_modules/@lit-labs/virtualizer/src/virtualize.ts:139:13)
+dispatchEvent (node_modules/@lit-labs/virtualizer/src/Virtualizer.ts:816:23)
+2025-10-28 17:19:22.051 ERROR (MainThread) [aiodhcpwatcher] Error while processing dhcp packet: [Errno 100] Network is down
+2025-10-29 10:28:09.300 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 10:38:09.293 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 10:48:09.289 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 10:58:09.294 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 10:59:36.087 WARNING (MainThread) [zeroconf] Error with socket 16 (('192.168.30.28', 5353))): [Errno 101] Network unreachable
+Traceback (most recent call last):
+  File "/usr/local/lib/python3.13/asyncio/selector_events.py", line 1269, in sendto
+    self._sock.sendto(data, addr)
+    ~~~~~~~~~~~~~~~~~^^^^^^^^^^^^
+OSError: [Errno 101] Network unreachable
+2025-10-29 11:08:09.967 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 11:18:09.966 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 11:28:09.972 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 11:38:09.967 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 11:48:09.977 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 11:58:09.978 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 12:08:09.980 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 12:18:09.972 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 12:28:09.973 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 12:38:09.975 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 12:48:09.975 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 12:58:09.975 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 13:08:09.976 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 13:18:09.977 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 13:28:09.977 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 13:38:09.989 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 13:48:09.991 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 13:58:09.994 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 14:08:10.256 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 14:18:10.061 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 14:28:10.063 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 14:38:10.062 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 14:48:10.076 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 14:58:10.062 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 15:08:10.075 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 15:18:10.071 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 15:28:10.072 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 15:38:10.073 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 15:41:13.788 WARNING (MainThread) [homeassistant.helpers.entity] Updating state for sun.sun (<class 'homeassistant.components.sun.entity.Sun'>) took 2.085 seconds. Please create a bug report at https://github.com/home-assistant/core/issues?q=is%3Aopen+is%3Aissue+label%3A%22integration%3A+sun%22
+2025-10-29 15:48:10.079 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 15:58:10.078 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 16:08:10.079 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 16:18:10.086 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 16:28:10.083 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 16:38:10.079 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 16:48:10.073 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 16:58:10.083 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
+2025-10-29 17:08:10.075 ERROR (MainThread) [async_upnp_client.ssdp] Received error: [Errno 101] Network unreachable, transport: <_SelectorDatagramTransport fd=28 read=polling write=<idle, bufsize=0>>, socket: <asyncio.TransportSocket fd=28, family=2, type=2, proto=0, laddr=('0.0.0.0', 51487)>
