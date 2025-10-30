@@ -1,0 +1,16 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "image",
+  "data": {
+    "items": [
+      {
+        "id": "af0588734522ab34dc0f0e5ba8d7c549",
+        "filesize": 29516,
+        "content_type": "image/jpeg",
+        "name": "photo.png",
+        "uploaded_at": "2025-10-27T03:24:23.982500+00:00"
+      }
+    ]
+  }
+}

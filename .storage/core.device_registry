@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "minor_version": 12,
+  "key": "core.device_registry",
+  "data": {
+    "devices": [
+      {"area_id":null,"config_entries":["01K8HQTASME7W77Z87X619EP27"],"config_entries_subentries":{"01K8HQTASME7W77Z87X619EP27":[null]},"configuration_url":null,"connections":[],"created_at":"2025-10-27T02:26:36.981848+00:00","disabled_by":null,"entry_type":"service","hw_version":null,"id":"abeaa92c02f47fef54c88799e5b6ed6c","identifiers":[["sun","01K8HQTASME7W77Z87X619EP27"]],"labels":[],"manufacturer":null,"model":null,"model_id":null,"modified_at":"2025-10-27T02:26:36.981875+00:00","name_by_user":null,"name":"Sun","primary_config_entry":"01K8HQTASME7W77Z87X619EP27","serial_number":null,"sw_version":null,"via_device_id":null},
+      {"area_id":null,"config_entries":["01K8HQTBGHANQJ0Z931W0FR1WY"],"config_entries_subentries":{"01K8HQTBGHANQJ0Z931W0FR1WY":[null]},"configuration_url":"homeassistant://config/backup","connections":[],"created_at":"2025-10-27T02:26:37.731219+00:00","disabled_by":null,"entry_type":"service","hw_version":null,"id":"fd20728a60fd6b7987c599591d45cddb","identifiers":[["backup","backup_manager"]],"labels":[],"manufacturer":"Home Assistant","model":"Home Assistant Backup","model_id":null,"modified_at":"2025-10-27T02:26:37.731249+00:00","name_by_user":null,"name":"Backup","primary_config_entry":"01K8HQTBGHANQJ0Z931W0FR1WY","serial_number":null,"sw_version":"2025.10.4","via_device_id":null},
+      {"area_id":null,"config_entries":["01K8HQXSQP3EA7YJ9WH20H14KB"],"config_entries_subentries":{"01K8HQXSQP3EA7YJ9WH20H14KB":[null]},"configuration_url":"https://www.met.no/en","connections":[],"created_at":"2025-10-27T02:28:32.016538+00:00","disabled_by":null,"entry_type":"service","hw_version":null,"id":"e1d7bf5f095c14db9b534300b0738a4b","identifiers":[["met","01K8HQXSQP3EA7YJ9WH20H14KB"]],"labels":[],"manufacturer":"Met.no","model":"Forecast","model_id":null,"modified_at":"2025-10-27T02:28:32.016561+00:00","name_by_user":null,"name":"Forecast","primary_config_entry":"01K8HQXSQP3EA7YJ9WH20H14KB","serial_number":null,"sw_version":null,"via_device_id":null}
+    ],
+    "deleted_devices": [
+      {"area_id":null,"config_entries":[],"config_entries_subentries":{},"connections":[["bluetooth","DC:1B:A1:C5:1E:BB"]],"created_at":"2025-10-27T02:26:37.705994+00:00","disabled_by":null,"disabled_by_undefined":false,"identifiers":[],"id":"78ae72fae94e7bb3bd498d977c973ecd","labels":[],"modified_at":"2025-10-27T03:04:54.714154+00:00","name_by_user":null,"orphaned_timestamp":1761534294.7141225}
+    ]
+  }
+}

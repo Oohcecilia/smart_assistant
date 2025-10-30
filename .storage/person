@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "minor_version": 1,
+  "key": "person",
+  "data": {
+    "items": [
+      {
+        "id": "larry_cecilia_jr",
+        "name": "Larry Cecilia Jr.",
+        "user_id": "332aac371c314513af8413f0d603e36d",
+        "device_trackers": []
+      }
+    ]
+  }
+}
